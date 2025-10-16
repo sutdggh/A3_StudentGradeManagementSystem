@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="jumbotron">
+    <h1 class="display-4">Welcome to Student Grade Management System</h1>
+    <p class="lead">This system allows you to manage student information and their grades.</p>
+    <hr class="my-4">
+    <p>Use the navigation menu to access different features.</p>
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Students</h5>
+                    <p class="card-text">Manage student information</p>
+                    <a href="{{ url_for('students') }}" class="btn btn-primary">Go to Students</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Grades</h5>
+                    <p class="card-text">Manage student grades</p>
+                    <a href="{{ url_for('grades') }}" class="btn btn-primary">Go to Grades</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Bulk Import</h5>
+                    <p class="card-text">Import grades in bulk</p>
+                    <a href="{{ url_for('bulk_import') }}" class="btn btn-primary">Go to Bulk Import</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,2 @@
+Student ID|Name|Subject|Score|Semester
+S101|xiaoming|Test|100|1
